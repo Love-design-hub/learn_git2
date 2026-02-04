@@ -1,1 +1,2 @@
 this is some text inside fourth.txt
+this is some text inside third.txtthis is an addtiona line in fourth.txt
